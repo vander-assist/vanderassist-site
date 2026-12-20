@@ -1,0 +1,12 @@
+/* Native contact / request forms (replace the old embedded forms). */
+.vx .form-slot,.vx-form .form-slot{background:#fff;border:1px solid var(--line,#e3e7ef);border-radius:var(--radius,16px);box-shadow:var(--shadow,0 10px 30px rgba(0,32,85,.08));padding:24px;height:auto}
+.mform{display:grid;gap:14px;font-family:"Montserrat",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#16213a;text-align:left}
+.mform .mf{display:grid;gap:6px}
+.mform label{font-weight:600;font-size:.92rem;color:#002055}
+.mform .req{color:#d94e00}
+.mform input,.mform textarea{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border:1px solid #cfd6e4;border-radius:10px;background:#fff;color:#16213a;box-sizing:border-box}
+.mform input:focus,.mform textarea:focus{outline:3px solid rgba(252,92,3,.25);border-color:#FC5C03}
+.mform .btn{justify-self:start;cursor:pointer}
+.mform .mf-note{margin:0;font-size:.88rem;color:#55607a}
+.mform .mf-note a{color:#002055}
+.mform .mf-status{margin:0;font-size:.92rem;font-weight:600;color:#002055;min-height:1.2em}
