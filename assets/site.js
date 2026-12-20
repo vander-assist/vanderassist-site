@@ -19,7 +19,7 @@
     var to = f.getAttribute('data-mailto');
     var href = 'mailto:' + to + '?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(lines.join('\n') + '\n');
     var st = f.querySelector('.mf-status');
-    if (st) st.innerHTML = 'Your email app should open with your message ready. If it does not, email <a href="mailto:' + to + '">' + to + '</a> or call <a href="tel:+19183091694">(918) 309-1694</a>.';
+    if (st) st.innerHTML = 'Your email app should open with your message ready. If it does not, email <a href="mailto:' + to + '">' + to + '</a> or call <a href="tel:+19189489977">(918) 948-9977</a>.';
     window.location.href = href;
   }
   function init() {
